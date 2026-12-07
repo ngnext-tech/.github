@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="NG-NeXT Tech. Private cloud and network infrastructure: built, migrated and run on our own hardware.">
+  <rect width="1200" height="300" rx="18" fill="#111a36"/>
+  <g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="64" y="112" font-size="68" font-weight="700" letter-spacing="-1.5" fill="#eef1fb">NG-NeXT Tech</text>
+    <text x="66" y="160" font-size="25" fill="#a9b4d4">Private cloud and network infrastructure, on our own hardware.</text>
+    <path d="M64 232 Q 152 200 240 232 T 416 232 T 592 232 T 768 232 T 944 232 T 1136 232" fill="none" stroke="#f0a93c" stroke-width="3.5" stroke-linecap="round"/>
+    <g fill="#111a36" stroke="#5fc7cf" stroke-width="4.5">
+      <circle cx="240" cy="232" r="10"/><circle cx="592" cy="232" r="10"/><circle cx="944" cy="232" r="10"/>
+    </g>
+    <g font-size="21" font-weight="600" fill="#eef1fb" text-anchor="middle">
+      <text x="240" y="272">Build</text><text x="592" y="272">Migrate</text><text x="944" y="272">Run</text>
+    </g>
+  </g>
+</svg>
